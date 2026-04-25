@@ -1,3 +1,7 @@
-Add-Content .gitignore "`ndist/"
-Add-Content .gitignore "build/"
-Add-Content .gitignore "*.spec"
+@"
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+"@ | Out-File -FilePath .gitignore -Encoding utf8
