@@ -6,3 +6,12 @@ __pycache__/
 *.pyc
 *.pyo
 "@ | Out-File -FilePath .gitignore -Encoding utf8 -Append
+
+# Xóa __pycache__ đang bị track
+git rm -r --cached __pycache__/ 2>$null
+git rm -r --cached app/__pycache__/ 2>$null
+git rm -r --cached app/actions/__pycache__/ 2>$null
+git rm -r --cached core/__pycache__/ 2>$null
+skills-lock.json
+skills/
+.agents/
