@@ -1,0 +1,3 @@
+Add-Content .gitignore "`ndist/"
+Add-Content .gitignore "build/"
+Add-Content .gitignore "*.spec"
